@@ -1,0 +1,23 @@
+AWAZ TARJUMAN - START HERE (koi install nahi chahiye)
+
+1. RUN.bat double-click karo (ya terminal mein: python run.py)
+2. Browser mein kholo:  http://127.0.0.1:8770
+   ZAROORI: Chrome ya Edge use karo, aur INTERNET ON rakho -
+   mic se awaz pehchanna (speech recognition) Chrome ki online
+   service hai. Internet na ho to mic nahi sunega.
+3. Pehle "Awaz test karo" dabao - awaz aani chahiye.
+4. BOLNA: mic dabao -> bolo -> mic dobara dabao.
+   Jo suna, wo screen par "🗣️" ke saath likha aayega,
+   phir tarjuma khud awaz mein sunega.
+   Neeche peeli patti hilti hai to mic tumhari awaz sun raha hai.
+5. Person A: Pashto/Punjabi bolo -> Urdu tarjuma awaz mein
+   Person B: Urdu bolo -> wapis Pashto/Punjabi awaz mein
+6. Mic phir bhi na chale to neeche diye jumle tap karo -
+   tarjuma foran awaz mein sunega (demo backup).
+
+Agar mic "ijazat nahi mili" kahe: address bar ke lock/mic icon
+par click karke Microphone = Allow karo, page refresh karo.
+
+Model dobara train karna ho to:
+  python train_translator.py
+  python train_model.py

@@ -1,0 +1,1551 @@
+{
+ "meta": {
+  "name": "Awaz Tarjuman phrase dataset",
+  "note": "Draft example phrases for hackathon prototype. Verify Pashto/Punjabi wording with native speakers before real deployment. Phrasebook matches are labelled as phrasebook, never as live AI translation.",
+  "version": "1.0"
+ },
+ "languages": [
+  {
+   "id": "pashto",
+   "label": "Pashto",
+   "native": "پښتو",
+   "icon": "🏔️",
+   "speech_code": "ps-AF"
+  },
+  {
+   "id": "punjabi",
+   "label": "Punjabi",
+   "native": "پنجابی",
+   "icon": "🌾",
+   "speech_code": "pa-IN"
+  },
+  {
+   "id": "urdu",
+   "label": "Urdu",
+   "native": "اردو",
+   "icon": "🕌",
+   "speech_code": "ur-PK"
+  },
+  {
+   "id": "english",
+   "label": "English",
+   "native": "English",
+   "icon": "🔤",
+   "speech_code": "en-US"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "p001",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "mata madad pakar da, zar tar zara",
+    "script": "ماته مرسته پکار ده، ژر تر ژره"
+   },
+   "punjabi": {
+    "roman": "mainu madad chahidi hai, jaldi",
+    "script": "مینوں مدد چاہیدی اے، جلدی"
+   },
+   "urdu": {
+    "script": "مجھے مدد چاہیے، جلدی کریں",
+    "roman": "mujhe madad chahiye, jaldi karein"
+   },
+   "english": {
+    "script": "I need help, quickly please",
+    "roman": "I need help, quickly please"
+   }
+  },
+  {
+   "id": "p002",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "zama pa seena ke dard de",
+    "script": "زما په سینه کې درد دی"
+   },
+   "punjabi": {
+    "roman": "meri chhati vich dard hai",
+    "script": "میری چھاتی وچ درد اے"
+   },
+   "urdu": {
+    "script": "میرے سینے میں درد ہے",
+    "roman": "mere seene mein dard hai"
+   },
+   "english": {
+    "script": "I have chest pain",
+    "roman": "I have chest pain"
+   }
+  },
+  {
+   "id": "p003",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "za saah na sham akhistay",
+    "script": "زه ساه نه شم اخیستی"
+   },
+   "punjabi": {
+    "roman": "mainu saah nahi aa reha",
+    "script": "مینوں ساہ نہیں آ رہیا"
+   },
+   "urdu": {
+    "script": "مجھے سانس نہیں آ رہا",
+    "roman": "mujhe saans nahi aa raha"
+   },
+   "english": {
+    "script": "I cannot breathe",
+    "roman": "I cannot breathe"
+   }
+  },
+  {
+   "id": "p004",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "ambulance raghwara",
+    "script": "امبولانس راوغواړه"
+   },
+   "punjabi": {
+    "roman": "ambulance bulao",
+    "script": "ایمبولینس بلاؤ"
+   },
+   "urdu": {
+    "script": "ایمبولینس بلائیں",
+    "roman": "ambulance bulayein"
+   },
+   "english": {
+    "script": "Call an ambulance",
+    "roman": "Call an ambulance"
+   }
+  },
+  {
+   "id": "p005",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "hagha behosha de",
+    "script": "هغه بې هوښه دی"
+   },
+   "punjabi": {
+    "roman": "oh behosh hai",
+    "script": "اوہ بے ہوش اے"
+   },
+   "urdu": {
+    "script": "وہ بے ہوش ہے",
+    "roman": "woh behosh hai"
+   },
+   "english": {
+    "script": "He/she is unconscious",
+    "roman": "He/she is unconscious"
+   }
+  },
+  {
+   "id": "p006",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "wina bahigi, madad wakra",
+    "script": "وینه بهیږي، مرسته وکړه"
+   },
+   "punjabi": {
+    "roman": "khoon vag reha hai, madad karo",
+    "script": "خون وگ رہیا اے، مدد کرو"
+   },
+   "urdu": {
+    "script": "خون بہہ رہا ہے، مدد کریں",
+    "roman": "khoon beh raha hai, madad karein"
+   },
+   "english": {
+    "script": "There is bleeding, please help",
+    "roman": "There is bleeding, please help"
+   }
+  },
+  {
+   "id": "p007",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "zama mashoom der narogha de",
+    "script": "زما ماشوم ډېر ناروغه دی"
+   },
+   "punjabi": {
+    "roman": "mera bacha bohat bimar hai",
+    "script": "میرا بچہ بہت بیمار اے"
+   },
+   "urdu": {
+    "script": "میرا بچہ بہت بیمار ہے",
+    "roman": "mera bacha bohat bimar hai"
+   },
+   "english": {
+    "script": "My child is very sick",
+    "roman": "My child is very sick"
+   }
+  },
+  {
+   "id": "p008",
+   "category": "emergency",
+   "urgency_hint": "emergency",
+   "pashto": {
+    "roman": "aag walageda, bahar wuza",
+    "script": "اور ولګېده، بهر ووځه"
+   },
+   "punjabi": {
+    "roman": "agg lag gayi, bahar niklo",
+    "script": "اگ لگ گئی، باہر نکلو"
+   },
+   "urdu": {
+    "script": "آگ لگ گئی ہے، باہر نکلیں",
+    "roman": "aag lag gayi hai, bahar niklein"
+   },
+   "english": {
+    "script": "There is a fire, get out",
+    "roman": "There is a fire, get out"
+   }
+  },
+  {
+   "id": "p009",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata doctor pakar de",
+    "script": "ماته ډاکټر پکار دی"
+   },
+   "punjabi": {
+    "roman": "mainu doctor chahida hai",
+    "script": "مینوں ڈاکٹر چاہیدا اے"
+   },
+   "urdu": {
+    "script": "مجھے ڈاکٹر چاہیے",
+    "roman": "mujhe doctor chahiye"
+   },
+   "english": {
+    "script": "I need a doctor",
+    "roman": "I need a doctor"
+   }
+  },
+  {
+   "id": "p010",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama sar dard kawi",
+    "script": "زما سر درد کوي"
+   },
+   "punjabi": {
+    "roman": "mere sir vich dard hai",
+    "script": "میرے سر وچ درد اے"
+   },
+   "urdu": {
+    "script": "میرے سر میں درد ہے",
+    "roman": "mere sar mein dard hai"
+   },
+   "english": {
+    "script": "My head hurts",
+    "roman": "My head hurts"
+   }
+  },
+  {
+   "id": "p011",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata taba da",
+    "script": "ماته تبه ده"
+   },
+   "punjabi": {
+    "roman": "mainu bukhar hai",
+    "script": "مینوں بخار اے"
+   },
+   "urdu": {
+    "script": "مجھے بخار ہے",
+    "roman": "mujhe bukhar hai"
+   },
+   "english": {
+    "script": "I have a fever",
+    "roman": "I have a fever"
+   }
+  },
+  {
+   "id": "p012",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama khetta dard kawi",
+    "script": "زما خېټه درد کوي"
+   },
+   "punjabi": {
+    "roman": "mere pet vich dard hai",
+    "script": "میرے پیٹ وچ درد اے"
+   },
+   "urdu": {
+    "script": "میرے پیٹ میں درد ہے",
+    "roman": "mere pet mein dard hai"
+   },
+   "english": {
+    "script": "I have stomach pain",
+    "roman": "I have stomach pain"
+   }
+  },
+  {
+   "id": "p013",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za chakkar waham",
+    "script": "زه چکر وهم"
+   },
+   "punjabi": {
+    "roman": "mainu chakkar aa rahe ne",
+    "script": "مینوں چکر آ رہے نے"
+   },
+   "urdu": {
+    "script": "مجھے چکر آ رہے ہیں",
+    "roman": "mujhe chakkar aa rahe hain"
+   },
+   "english": {
+    "script": "I feel dizzy",
+    "roman": "I feel dizzy"
+   }
+  },
+  {
+   "id": "p014",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "doctor ba kala razi",
+    "script": "ډاکټر به کله راځي"
+   },
+   "punjabi": {
+    "roman": "doctor kadon aavega",
+    "script": "ڈاکٹر کدوں آوے گا"
+   },
+   "urdu": {
+    "script": "ڈاکٹر کب آئیں گے",
+    "roman": "doctor kab aayenge"
+   },
+   "english": {
+    "script": "When will the doctor come",
+    "roman": "When will the doctor come"
+   }
+  },
+  {
+   "id": "p015",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama report raghali da",
+    "script": "زما راپور راغلی دی"
+   },
+   "punjabi": {
+    "roman": "meri report aa gayi hai",
+    "script": "میری رپورٹ آ گئی اے"
+   },
+   "urdu": {
+    "script": "میری رپورٹ آ گئی ہے",
+    "roman": "meri report aa gayi hai"
+   },
+   "english": {
+    "script": "My report has arrived",
+    "roman": "My report has arrived"
+   }
+  },
+  {
+   "id": "p016",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata checkup pakar de",
+    "script": "ماته معاینه پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu checkup karwana hai",
+    "script": "مینوں چیک اپ کروانا اے"
+   },
+   "urdu": {
+    "script": "مجھے چیک اپ کروانا ہے",
+    "roman": "mujhe checkup karwana hai"
+   },
+   "english": {
+    "script": "I need a checkup",
+    "roman": "I need a checkup"
+   }
+  },
+  {
+   "id": "p017",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "emergency ward cherta de",
+    "script": "بیړنی وارډ چېرته دی"
+   },
+   "punjabi": {
+    "roman": "emergency ward kithe hai",
+    "script": "ایمرجنسی وارڈ کتھے اے"
+   },
+   "urdu": {
+    "script": "ایمرجنسی وارڈ کہاں ہے",
+    "roman": "emergency ward kahan hai"
+   },
+   "english": {
+    "script": "Where is the emergency ward",
+    "roman": "Where is the emergency ward"
+   }
+  },
+  {
+   "id": "p018",
+   "category": "hospital",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "dard der zyat de",
+    "script": "درد ډېر زیات دی"
+   },
+   "punjabi": {
+    "roman": "dard bohat zyada hai",
+    "script": "درد بہت زیادہ اے"
+   },
+   "urdu": {
+    "script": "درد بہت زیادہ ہے",
+    "roman": "dard bohat zyada hai"
+   },
+   "english": {
+    "script": "The pain is very severe",
+    "roman": "The pain is very severe"
+   }
+  },
+  {
+   "id": "p019",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata da tabe dawa pakar da",
+    "script": "ماته د تبې دوا پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu bukhar di dawa chahidi hai",
+    "script": "مینوں بخار دی دوا چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے بخار کی دوا چاہیے",
+    "roman": "mujhe bukhar ki dawa chahiye"
+   },
+   "english": {
+    "script": "I need medicine for fever",
+    "roman": "I need medicine for fever"
+   }
+  },
+  {
+   "id": "p020",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da dawa pa tso da",
+    "script": "دا دوا په څو ده"
+   },
+   "punjabi": {
+    "roman": "eh dawa kinne di hai",
+    "script": "ایہ دوا کنے دی اے"
+   },
+   "urdu": {
+    "script": "یہ دوا کتنے کی ہے",
+    "roman": "ye dawa kitne ki hai"
+   },
+   "english": {
+    "script": "How much is this medicine",
+    "roman": "How much is this medicine"
+   }
+  },
+  {
+   "id": "p021",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da goli pa oraz ke tso zala khwaram",
+    "script": "دا ګولۍ په ورځ کې څو ځله خورم"
+   },
+   "punjabi": {
+    "roman": "eh goli din vich kinni vaar khawan",
+    "script": "ایہ گولی دن وچ کنی وار کھاواں"
+   },
+   "urdu": {
+    "script": "یہ گولی دن میں کتنی دفعہ کھاؤں",
+    "roman": "ye goli din mein kitni dafa khaun"
+   },
+   "english": {
+    "script": "How many times a day should I take this tablet",
+    "roman": "How many times a day should I take this tablet"
+   }
+  },
+  {
+   "id": "p022",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata da tukhi sharbat pakar de",
+    "script": "ماته د ټوخي شربت پکار دی"
+   },
+   "punjabi": {
+    "roman": "mainu khang da syrup chahida hai",
+    "script": "مینوں کھنگ دا سیرپ چاہیدا اے"
+   },
+   "urdu": {
+    "script": "مجھے کھانسی کا سیرپ چاہیے",
+    "roman": "mujhe khansi ka syrup chahiye"
+   },
+   "english": {
+    "script": "I need cough syrup",
+    "roman": "I need cough syrup"
+   }
+  },
+  {
+   "id": "p023",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da dawa da khorak na pas khwara",
+    "script": "دا دوا د خوراک نه پس خوره"
+   },
+   "punjabi": {
+    "roman": "eh dawa khane ton baad khao",
+    "script": "ایہ دوا کھانے توں بعد کھاؤ"
+   },
+   "urdu": {
+    "script": "یہ دوا کھانے کے بعد کھائیں",
+    "roman": "ye dawa khane ke baad khayein"
+   },
+   "english": {
+    "script": "Take this medicine after food",
+    "roman": "Take this medicine after food"
+   }
+  },
+  {
+   "id": "p024",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata bandage pakar de",
+    "script": "ماته پټۍ پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu bandage chahidi hai",
+    "script": "مینوں بینڈیج چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے بینڈیج چاہیے",
+    "roman": "mujhe bandage chahiye"
+   },
+   "english": {
+    "script": "I need a bandage",
+    "roman": "I need a bandage"
+   }
+  },
+  {
+   "id": "p025",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da dawa da mashoomano dapara da",
+    "script": "دا دوا د ماشومانو لپاره ده"
+   },
+   "punjabi": {
+    "roman": "eh dawa bachiyan layi hai",
+    "script": "ایہ دوا بچیاں لئی اے"
+   },
+   "urdu": {
+    "script": "یہ دوا بچوں کے لیے ہے",
+    "roman": "ye dawa bachon ke liye hai"
+   },
+   "english": {
+    "script": "This medicine is for children",
+    "roman": "This medicine is for children"
+   }
+  },
+  {
+   "id": "p026",
+   "category": "pharmacy",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "dawa ba tar kala khwaram",
+    "script": "دوا به تر کله خورم"
+   },
+   "punjabi": {
+    "roman": "dawa kadon tak khawan",
+    "script": "دوا کدوں تک کھاواں"
+   },
+   "urdu": {
+    "script": "دوا کب تک کھانی ہے",
+    "roman": "dawa kab tak khani hai"
+   },
+   "english": {
+    "script": "How long should I take the medicine",
+    "roman": "How long should I take the medicine"
+   }
+  },
+  {
+   "id": "p027",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata account khlasawal pakar di",
+    "script": "ماته حساب خلاصول پکار دي"
+   },
+   "punjabi": {
+    "roman": "mainu account khulwana hai",
+    "script": "مینوں اکاؤنٹ کھلوانا اے"
+   },
+   "urdu": {
+    "script": "مجھے اکاؤنٹ کھلوانا ہے",
+    "roman": "mujhe account khulwana hai"
+   },
+   "english": {
+    "script": "I want to open an account",
+    "roman": "I want to open an account"
+   }
+  },
+  {
+   "id": "p028",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama pa account ke tso paisi di",
+    "script": "زما په حساب کې څو پیسې دي"
+   },
+   "punjabi": {
+    "roman": "mere account vich kinne paise ne",
+    "script": "میرے اکاؤنٹ وچ کنے پیسے نے"
+   },
+   "urdu": {
+    "script": "میرے اکاؤنٹ میں کتنے پیسے ہیں",
+    "roman": "mere account mein kitne paise hain"
+   },
+   "english": {
+    "script": "How much money is in my account",
+    "roman": "How much money is in my account"
+   }
+  },
+  {
+   "id": "p029",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata paisi rawastal pakar di",
+    "script": "ماته پیسې راویستل پکار دي"
+   },
+   "punjabi": {
+    "roman": "mainu paise kadhwane ne",
+    "script": "مینوں پیسے کڈھوانے نے"
+   },
+   "urdu": {
+    "script": "مجھے پیسے نکلوانے ہیں",
+    "roman": "mujhe paise nikalwane hain"
+   },
+   "english": {
+    "script": "I want to withdraw money",
+    "roman": "I want to withdraw money"
+   }
+  },
+  {
+   "id": "p030",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da form sanga dak kam",
+    "script": "دا فورم څنګه ډک کړم"
+   },
+   "punjabi": {
+    "roman": "eh form kiven bharan",
+    "script": "ایہ فارم کیویں بھراں"
+   },
+   "urdu": {
+    "script": "یہ فارم کیسے بھروں",
+    "roman": "ye form kaise bharun"
+   },
+   "english": {
+    "script": "How do I fill this form",
+    "roman": "How do I fill this form"
+   }
+  },
+  {
+   "id": "p031",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama card kar na kawi",
+    "script": "زما کارډ کار نه کوي"
+   },
+   "punjabi": {
+    "roman": "mera card kam nahi kar reha",
+    "script": "میرا کارڈ کم نہیں کر رہیا"
+   },
+   "urdu": {
+    "script": "میرا کارڈ کام نہیں کر رہا",
+    "roman": "mera card kaam nahi kar raha"
+   },
+   "english": {
+    "script": "My card is not working",
+    "roman": "My card is not working"
+   }
+  },
+  {
+   "id": "p032",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata da shanakhti card copy pakar da",
+    "script": "ماته د شناختي کارډ کاپي پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu shanakhti card di copy chahidi hai",
+    "script": "مینوں شناختی کارڈ دی کاپی چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے شناختی کارڈ کی کاپی چاہیے",
+    "roman": "mujhe shanakhti card ki copy chahiye"
+   },
+   "english": {
+    "script": "I need a copy of my identity card",
+    "roman": "I need a copy of my identity card"
+   }
+  },
+  {
+   "id": "p033",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da daftar kala bandigi",
+    "script": "دا دفتر کله بندیږي"
+   },
+   "punjabi": {
+    "roman": "eh daftar kadon band hunda hai",
+    "script": "ایہ دفتر کدوں بند ہوندا اے"
+   },
+   "urdu": {
+    "script": "یہ دفتر کب بند ہوتا ہے",
+    "roman": "ye daftar kab band hota hai"
+   },
+   "english": {
+    "script": "When does this office close",
+    "roman": "When does this office close"
+   }
+  },
+  {
+   "id": "p034",
+   "category": "bank",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata raseed pakar de",
+    "script": "ماته رسید پکار دی"
+   },
+   "punjabi": {
+    "roman": "mainu raseed chahidi hai",
+    "script": "مینوں رسید چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے رسید چاہیے",
+    "roman": "mujhe raseed chahiye"
+   },
+   "english": {
+    "script": "I need a receipt",
+    "roman": "I need a receipt"
+   }
+  },
+  {
+   "id": "p035",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da pa tso de",
+    "script": "دا په څو دی"
+   },
+   "punjabi": {
+    "roman": "eh kinne da hai",
+    "script": "ایہ کنے دا اے"
+   },
+   "urdu": {
+    "script": "یہ کتنے کا ہے",
+    "roman": "ye kitne ka hai"
+   },
+   "english": {
+    "script": "How much is this",
+    "roman": "How much is this"
+   }
+  },
+  {
+   "id": "p036",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "qimat kam ka",
+    "script": "قیمت کم کړه"
+   },
+   "punjabi": {
+    "roman": "daam ghat karo",
+    "script": "دام گھٹ کرو"
+   },
+   "urdu": {
+    "script": "دام کم کریں",
+    "roman": "daam kam karein"
+   },
+   "english": {
+    "script": "Please lower the price",
+    "roman": "Please lower the price"
+   }
+  },
+  {
+   "id": "p037",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "der gran de",
+    "script": "ډېر ګران دی"
+   },
+   "punjabi": {
+    "roman": "bohat mehenga hai",
+    "script": "بہت مہنگا اے"
+   },
+   "urdu": {
+    "script": "بہت مہنگا ہے",
+    "roman": "bohat mehenga hai"
+   },
+   "english": {
+    "script": "It is too expensive",
+    "roman": "It is too expensive"
+   }
+  },
+  {
+   "id": "p038",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata dwa kilo aalu pakar di",
+    "script": "ماته دوه کیلو الو پکار دي"
+   },
+   "punjabi": {
+    "roman": "mainu do kilo aalu chahide ne",
+    "script": "مینوں دو کلو آلو چاہیدے نے"
+   },
+   "urdu": {
+    "script": "مجھے دو کلو آلو چاہئیں",
+    "roman": "mujhe do kilo aalu chahiye"
+   },
+   "english": {
+    "script": "I need two kilos of potatoes",
+    "roman": "I need two kilos of potatoes"
+   }
+  },
+  {
+   "id": "p039",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "aakhiri qimat waya",
+    "script": "اخري قیمت ووایه"
+   },
+   "punjabi": {
+    "roman": "aakhri daam dasso",
+    "script": "آخری دام دسو"
+   },
+   "urdu": {
+    "script": "آخری دام بتائیں",
+    "roman": "aakhri daam batayein"
+   },
+   "english": {
+    "script": "Tell me the final price",
+    "roman": "Tell me the final price"
+   }
+  },
+  {
+   "id": "p040",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata bill jor ka",
+    "script": "ماته بل جوړ کړه"
+   },
+   "punjabi": {
+    "roman": "mera bill bana deo",
+    "script": "میرا بل بنا دیو"
+   },
+   "urdu": {
+    "script": "میرا بل بنا دیں",
+    "roman": "mera bill bana dein"
+   },
+   "english": {
+    "script": "Please make my bill",
+    "roman": "Please make my bill"
+   }
+  },
+  {
+   "id": "p041",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "khula paisi shta",
+    "script": "خلاصې پیسې شته"
+   },
+   "punjabi": {
+    "roman": "khulle paise hain",
+    "script": "کھلے پیسے ہیں"
+   },
+   "urdu": {
+    "script": "کھلے پیسے ہیں",
+    "roman": "khulle paise hain"
+   },
+   "english": {
+    "script": "Do you have change",
+    "roman": "Do you have change"
+   }
+  },
+  {
+   "id": "p042",
+   "category": "market",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da rang rata wakhaya",
+    "script": "دا رنګ راته وښایه"
+   },
+   "punjabi": {
+    "roman": "eh rang vikhao",
+    "script": "ایہ رنگ وکھاؤ"
+   },
+   "urdu": {
+    "script": "یہ رنگ دکھائیں",
+    "roman": "ye rang dikhayein"
+   },
+   "english": {
+    "script": "Show me this colour",
+    "roman": "Show me this colour"
+   }
+  },
+  {
+   "id": "p043",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "bus stop cherta de",
+    "script": "بس سټاپ چېرته دی"
+   },
+   "punjabi": {
+    "roman": "bus stop kithe hai",
+    "script": "بس سٹاپ کتھے اے"
+   },
+   "urdu": {
+    "script": "بس اسٹاپ کہاں ہے",
+    "roman": "bus stop kahan hai"
+   },
+   "english": {
+    "script": "Where is the bus stop",
+    "roman": "Where is the bus stop"
+   }
+  },
+  {
+   "id": "p044",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "kiraya tso de",
+    "script": "کرایه څو ده"
+   },
+   "punjabi": {
+    "roman": "kiraya kinna hai",
+    "script": "کرایہ کنا اے"
+   },
+   "urdu": {
+    "script": "کرایہ کتنا ہے",
+    "roman": "kiraya kitna hai"
+   },
+   "english": {
+    "script": "How much is the fare",
+    "roman": "How much is the fare"
+   }
+  },
+  {
+   "id": "p045",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata station ta tlal pakar di",
+    "script": "ماته سټیشن ته تلل پکار دي"
+   },
+   "punjabi": {
+    "roman": "mainu station jana hai",
+    "script": "مینوں سٹیشن جانا اے"
+   },
+   "urdu": {
+    "script": "مجھے اسٹیشن جانا ہے",
+    "roman": "mujhe station jana hai"
+   },
+   "english": {
+    "script": "I need to go to the station",
+    "roman": "I need to go to the station"
+   }
+  },
+  {
+   "id": "p046",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "train ba kala razi",
+    "script": "اورګاډی به کله راځي"
+   },
+   "punjabi": {
+    "roman": "train kadon aavegi",
+    "script": "ٹرین کدوں آوے گی"
+   },
+   "urdu": {
+    "script": "ٹرین کب آئے گی",
+    "roman": "train kab aayegi"
+   },
+   "english": {
+    "script": "When will the train arrive",
+    "roman": "When will the train arrive"
+   }
+  },
+  {
+   "id": "p047",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za dalta kuzegam",
+    "script": "زه دلته کوزیږم"
+   },
+   "punjabi": {
+    "roman": "mainu ithe utarna hai",
+    "script": "مینوں اتھے اترنا اے"
+   },
+   "urdu": {
+    "script": "مجھے یہاں اترنا ہے",
+    "roman": "mujhe yahan utarna hai"
+   },
+   "english": {
+    "script": "I need to get off here",
+    "roman": "I need to get off here"
+   }
+  },
+  {
+   "id": "p048",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ticket pa tso de",
+    "script": "ټکټ په څو دی"
+   },
+   "punjabi": {
+    "roman": "ticket kinne di hai",
+    "script": "ٹکٹ کنے دی اے"
+   },
+   "urdu": {
+    "script": "ٹکٹ کتنے کی ہے",
+    "roman": "ticket kitne ki hai"
+   },
+   "english": {
+    "script": "How much is the ticket",
+    "roman": "How much is the ticket"
+   }
+  },
+  {
+   "id": "p049",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata taxi pakar da",
+    "script": "ماته ټکسي پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu taxi chahidi hai",
+    "script": "مینوں ٹیکسی چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے ٹیکسی چاہیے",
+    "roman": "mujhe taxi chahiye"
+   },
+   "english": {
+    "script": "I need a taxi",
+    "roman": "I need a taxi"
+   }
+  },
+  {
+   "id": "p050",
+   "category": "transport",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "da lar cherta zi",
+    "script": "دا لار چېرته ځي"
+   },
+   "punjabi": {
+    "roman": "eh rasta kithe janda hai",
+    "script": "ایہ رستہ کتھے جاندا اے"
+   },
+   "urdu": {
+    "script": "یہ راستہ کہاں جاتا ہے",
+    "roman": "ye rasta kahan jata hai"
+   },
+   "english": {
+    "script": "Where does this road go",
+    "roman": "Where does this road go"
+   }
+  },
+  {
+   "id": "p051",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata naukri pakar da",
+    "script": "ماته نوکري پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu naukri chahidi hai",
+    "script": "مینوں نوکری چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے نوکری چاہیے",
+    "roman": "mujhe naukri chahiye"
+   },
+   "english": {
+    "script": "I need a job",
+    "roman": "I need a job"
+   }
+  },
+  {
+   "id": "p052",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "tankha ba tso wi",
+    "script": "تنخوا به څو وي"
+   },
+   "punjabi": {
+    "roman": "tankhwah kinni milegi",
+    "script": "تنخواہ کنی ملے گی"
+   },
+   "urdu": {
+    "script": "تنخواہ کتنی ملے گی",
+    "roman": "tankhwah kitni milegi"
+   },
+   "english": {
+    "script": "What will the salary be",
+    "roman": "What will the salary be"
+   }
+  },
+  {
+   "id": "p053",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata chutti pakar da",
+    "script": "ماته چټي پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu chhutti chahidi hai",
+    "script": "مینوں چھٹی چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے چھٹی چاہیے",
+    "roman": "mujhe chhutti chahiye"
+   },
+   "english": {
+    "script": "I need a day off",
+    "roman": "I need a day off"
+   }
+  },
+  {
+   "id": "p054",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "kar ba kala shuru kigi",
+    "script": "کار به کله شروع کیږي"
+   },
+   "punjabi": {
+    "roman": "kam kadon shuru hoga",
+    "script": "کم کدوں شروع ہووے گا"
+   },
+   "urdu": {
+    "script": "کام کب شروع ہوگا",
+    "roman": "kaam kab shuru hoga"
+   },
+   "english": {
+    "script": "When will work start",
+    "roman": "When will work start"
+   }
+  },
+  {
+   "id": "p055",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama tajruba dwa kala da",
+    "script": "زما تجربه دوه کاله ده"
+   },
+   "punjabi": {
+    "roman": "mera tajurba do saal hai",
+    "script": "میرا تجربہ دو سال اے"
+   },
+   "urdu": {
+    "script": "میرا تجربہ دو سال ہے",
+    "roman": "mera tajurba do saal hai"
+   },
+   "english": {
+    "script": "I have two years of experience",
+    "roman": "I have two years of experience"
+   }
+  },
+  {
+   "id": "p056",
+   "category": "job",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "interview ba kala wi",
+    "script": "مرکه به کله وي"
+   },
+   "punjabi": {
+    "roman": "interview kadon hai",
+    "script": "انٹرویو کدوں اے"
+   },
+   "urdu": {
+    "script": "انٹرویو کب ہے",
+    "roman": "interview kab hai"
+   },
+   "english": {
+    "script": "When is the interview",
+    "roman": "When is the interview"
+   }
+  },
+  {
+   "id": "p057",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "assalam o alaikum, ta sanga ye",
+    "script": "السلام علیکم، ته څنګه یې"
+   },
+   "punjabi": {
+    "roman": "assalam o alaikum, tusi kiven ho",
+    "script": "السلام علیکم، تسی کیویں ہو"
+   },
+   "urdu": {
+    "script": "السلام علیکم، آپ کیسے ہیں",
+    "roman": "assalam o alaikum, aap kaise hain"
+   },
+   "english": {
+    "script": "Hello, how are you",
+    "roman": "Hello, how are you"
+   }
+  },
+  {
+   "id": "p058",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "zama num ahmed de",
+    "script": "زما نوم احمد دی"
+   },
+   "punjabi": {
+    "roman": "mera naam ahmed hai",
+    "script": "میرا ناں احمد اے"
+   },
+   "urdu": {
+    "script": "میرا نام احمد ہے",
+    "roman": "mera naam ahmed hai"
+   },
+   "english": {
+    "script": "My name is Ahmed",
+    "roman": "My name is Ahmed"
+   }
+  },
+  {
+   "id": "p059",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "staso num sa de",
+    "script": "ستاسو نوم څه دی"
+   },
+   "punjabi": {
+    "roman": "tuada naam ki hai",
+    "script": "تواڈا ناں کی اے"
+   },
+   "urdu": {
+    "script": "آپ کا نام کیا ہے",
+    "roman": "aap ka naam kya hai"
+   },
+   "english": {
+    "script": "What is your name",
+    "roman": "What is your name"
+   }
+  },
+  {
+   "id": "p060",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "dera manana",
+    "script": "ډېره مننه"
+   },
+   "punjabi": {
+    "roman": "bohat shukriya",
+    "script": "بہت شکریہ"
+   },
+   "urdu": {
+    "script": "بہت شکریہ",
+    "roman": "bohat shukriya"
+   },
+   "english": {
+    "script": "Thank you very much",
+    "roman": "Thank you very much"
+   }
+  },
+  {
+   "id": "p061",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "allah hafiz",
+    "script": "الله حافظ"
+   },
+   "punjabi": {
+    "roman": "allah hafiz",
+    "script": "اللہ حافظ"
+   },
+   "urdu": {
+    "script": "اللہ حافظ",
+    "roman": "allah hafiz"
+   },
+   "english": {
+    "script": "Goodbye",
+    "roman": "Goodbye"
+   }
+  },
+  {
+   "id": "p062",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "mata madad pakar da",
+    "script": "ماته مرسته پکار ده"
+   },
+   "punjabi": {
+    "roman": "mainu madad chahidi hai",
+    "script": "مینوں مدد چاہیدی اے"
+   },
+   "urdu": {
+    "script": "مجھے مدد چاہیے",
+    "roman": "mujhe madad chahiye"
+   },
+   "english": {
+    "script": "I need help",
+    "roman": "I need help"
+   }
+  },
+  {
+   "id": "p063",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "maafi ghwaram",
+    "script": "بخښنه غواړم"
+   },
+   "punjabi": {
+    "roman": "maaf karna",
+    "script": "معاف کرنا"
+   },
+   "urdu": {
+    "script": "معاف کیجیے",
+    "roman": "maaf kijiye"
+   },
+   "english": {
+    "script": "Excuse me / sorry",
+    "roman": "Excuse me / sorry"
+   }
+  },
+  {
+   "id": "p064",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za da peshawar na yam",
+    "script": "زه د پېښور نه یم"
+   },
+   "punjabi": {
+    "roman": "main peshawar ton aan",
+    "script": "میں پشاور توں آں"
+   },
+   "urdu": {
+    "script": "میں پشاور سے ہوں",
+    "roman": "main peshawar se hoon"
+   },
+   "english": {
+    "script": "I am from Peshawar",
+    "roman": "I am from Peshawar"
+   }
+  },
+  {
+   "id": "p065",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ta sa kave",
+    "script": "ته څه کوې"
+   },
+   "punjabi": {
+    "roman": "tusi ki kar rahe ho",
+    "script": "تسی کی کر رہے ہو"
+   },
+   "urdu": {
+    "script": "تم کیا کر رہے ہو",
+    "roman": "tum kya kar rahe ho"
+   },
+   "english": {
+    "script": "what are you doing",
+    "roman": "what are you doing"
+   }
+  },
+  {
+   "id": "p066",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ta cherta ze",
+    "script": "ته چېرته ځې"
+   },
+   "punjabi": {
+    "roman": "tusi kithe ja rahe ho",
+    "script": "تسی کتھے جا رہے ہو"
+   },
+   "urdu": {
+    "script": "تم کہاں جا رہے ہو",
+    "roman": "tum kahan ja rahe ho"
+   },
+   "english": {
+    "script": "where are you going",
+    "roman": "where are you going"
+   }
+  },
+  {
+   "id": "p067",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ta cherta osege",
+    "script": "ته چېرته اوسېږې"
+   },
+   "punjabi": {
+    "roman": "tusi kithe rehde ho",
+    "script": "تسی کتھے رہندے ہو"
+   },
+   "urdu": {
+    "script": "تم کہاں رہتے ہو",
+    "roman": "tum kahan rehte ho"
+   },
+   "english": {
+    "script": "where do you live",
+    "roman": "where do you live"
+   }
+  },
+  {
+   "id": "p068",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za kha yam manana",
+    "script": "زه ښه یم مننه"
+   },
+   "punjabi": {
+    "roman": "main theek haan shukriya",
+    "script": "میں ٹھیک آں شکریہ"
+   },
+   "urdu": {
+    "script": "میں ٹھیک ہوں شکریہ",
+    "roman": "main theek hoon shukriya"
+   },
+   "english": {
+    "script": "i am fine thank you",
+    "roman": "i am fine thank you"
+   }
+  },
+  {
+   "id": "p069",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ta sanga ye",
+    "script": "ته څنګه یې"
+   },
+   "punjabi": {
+    "roman": "tusi kiven ho",
+    "script": "تسی کیویں ہو"
+   },
+   "urdu": {
+    "script": "تم کیسے ہو",
+    "roman": "tum kaise ho"
+   },
+   "english": {
+    "script": "how are you",
+    "roman": "how are you"
+   }
+  },
+  {
+   "id": "p070",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za khorak khuram",
+    "script": "زه خوراک خورم"
+   },
+   "punjabi": {
+    "roman": "main khana kha reha haan",
+    "script": "میں کھانا کھا رہیا آں"
+   },
+   "urdu": {
+    "script": "میں کھانا کھا رہا ہوں",
+    "roman": "main khana kha raha hoon"
+   },
+   "english": {
+    "script": "i am eating food",
+    "roman": "i am eating food"
+   }
+  },
+  {
+   "id": "p071",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "za chai tsakam",
+    "script": "زه چای څښم"
+   },
+   "punjabi": {
+    "roman": "main chai pi reha haan",
+    "script": "میں چائے پی رہیا آں"
+   },
+   "urdu": {
+    "script": "میں چائے پی رہا ہوں",
+    "roman": "main chai pi raha hoon"
+   },
+   "english": {
+    "script": "i am drinking tea",
+    "roman": "i am drinking tea"
+   }
+  },
+  {
+   "id": "p072",
+   "category": "greetings",
+   "urgency_hint": "normal",
+   "pashto": {
+    "roman": "ta ba kala raze",
+    "script": "ته به کله راځې"
+   },
+   "punjabi": {
+    "roman": "tusi kadon aaoge",
+    "script": "تسی کدوں آؤ گے"
+   },
+   "urdu": {
+    "script": "تم کب آؤ گے",
+    "roman": "tum kab aaoge"
+   },
+   "english": {
+    "script": "when will you come",
+    "roman": "when will you come"
+   }
+  }
+ ]
+}
